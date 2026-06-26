@@ -1,0 +1,8 @@
+# Core dependency for both tools (upload_clips.py + dropbox_helper.py).
+requests
+
+# Extra dependencies for the Kick VOD tool (UPLOAD_VOD_TO_DROPBOX.py).
+# The Colab cell installs these itself at runtime; listed here for
+# local/non-Colab use. ffmpeg must also be available on PATH.
+playwright
+nest_asyncio

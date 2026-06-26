@@ -1,0 +1,6 @@
+.secrets.json
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
+.cursor/
